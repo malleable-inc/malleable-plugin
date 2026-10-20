@@ -1,6 +1,6 @@
 {
   "name": "malleable",
-  "version": "0.0.1",
+  "version": "0.0.2",
   "displayName": "Malleable",
   "description": "Build, test, and run the work your team repeats: approvals, requests, and recurring operations.",
   "author": {
@@ -9,6 +9,7 @@
   },
   "homepage": "https://www.usemalleable.com",
   "repository": "https://github.com/malleable-inc/malleable-plugin",
+  "license": "MIT",
   "keywords": [
     "workflows",
     "approvals",
