@@ -1,0 +1,24 @@
+{
+  "name": "malleable",
+  "version": "0.0.1",
+  "displayName": "Malleable",
+  "description": "Build, test, and run the work your team repeats: approvals, requests, and recurring operations.",
+  "author": {
+    "name": "Malleable",
+    "url": "https://www.usemalleable.com"
+  },
+  "homepage": "https://www.usemalleable.com",
+  "repository": "https://github.com/malleable-inc/malleable-plugin",
+  "keywords": [
+    "workflows",
+    "approvals",
+    "forms",
+    "automation",
+    "recurring work",
+    "slack"
+  ],
+  "icon": "./assets/logo.png",
+  "supportUrl": "https://www.usemalleable.com/support",
+  "privacyPolicyUrl": "https://www.usemalleable.com/privacy",
+  "termsOfServiceUrl": "https://www.usemalleable.com/terms"
+}

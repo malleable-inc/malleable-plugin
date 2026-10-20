@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "malleable": {
+      "type": "http",
+      "url": "https://www.usemalleable.com/mcp"
+    }
+  }
+}
