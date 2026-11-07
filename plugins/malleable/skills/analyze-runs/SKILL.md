@@ -24,6 +24,8 @@ Then say what kind of problem it is, because each has a different fix:
 
 `tally-collected-data` counts, across the use case's real executions, how many carry each value of one key, for up to its 50 most common values. Use it for the numbers: where executions end up, which categories come in, how often a decision goes each way. It leaves out tests and executions that never set the key. `list-executions` returns at most 25, filtered by status or collected data, so use it to pull examples from each group and read a few closely. When you report, say which figures are counts and which come from a sample, and how big the sample was.
 
+For anything else across executions, such as failure rates by week or how two values relate, run SQL with `read-file` on `malleable://uc:<id>/executions`. If the result has a `warning`, it covers only the newest executions, so say that when you report.
+
 To see whether a change helped, scope `list-executions` to a workflow version from `list-workflow-versions` and compare before and after.
 
 ## Act on it
