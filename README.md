@@ -9,7 +9,7 @@ This plugin lets Claude build, test, and improve workflows like these for you, a
 
 ## Install
 
-You'll need a Malleable account: [book a demo](https://www.usemalleable.com/contact).
+You'll need a Malleable account. [Start free](https://www.usemalleable.com/signup), no credit card required.
 
 In Claude Code:
 

@@ -1,6 +1,6 @@
 {
   "name": "malleable",
-  "version": "0.0.3",
+  "version": "0.0.4",
   "displayName": "Malleable",
   "description": "Build, test, and run the work your team repeats: approvals, requests, and recurring operations.",
   "author": {
