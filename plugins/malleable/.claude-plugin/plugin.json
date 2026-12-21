@@ -1,6 +1,6 @@
 {
   "name": "malleable",
-  "version": "0.0.8",
+  "version": "0.0.9",
   "displayName": "Malleable",
   "description": "Reliable AI for your team's repetitive work.\n\nClaude uses Malleable to build and run Agent Plans for your team's repetitive work.\n\n• Read each stage and approve your Agent Plan - know what Claude will do.\n• Save unlimited Agent Plans to your free Malleable account.\n• Claude follows your Agent Plan the same way every run.\n• Your team sees handoffs from Claude, to make human judgements.\n• Review run history on Malleable.",
   "author": {
@@ -18,7 +18,7 @@
     "recurring work",
     "slack"
   ],
-  "icon": "./assets/logo.png",
+  "icon": "./.claude-plugin/icon.png",
   "supportUrl": "https://www.usemalleable.com/support",
   "privacyPolicyUrl": "https://www.usemalleable.com/privacy",
   "termsOfServiceUrl": "https://www.usemalleable.com/terms"
