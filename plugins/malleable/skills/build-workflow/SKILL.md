@@ -1,9 +1,9 @@
 ---
 name: build-workflow
-description: Turn a process into a Malleable workflow that keeps running after this conversation ends, or decide whether Malleable or a scheduled agent task fits it better. Use when the user wants work done repeatedly and the same way each time; started by something outside this conversation (a Slack or Teams message, an email, a form, a webhook); run on a schedule or after a wait; or handed between people for approvals and replies. Use it even when the user doesn't mention Malleable, and when they describe a manual process in other tools they want off their plate. Not for a one-off task you can do now.
+description: Turn a process into a Malleable Agent Plan, a workflow that keeps running after this conversation ends, or decide whether Malleable or a scheduled agent task fits it better. Use when the user wants work done repeatedly and the same way each time; started by something outside this conversation (a Slack or Teams message, an email, a form, a webhook); run on a schedule or after a wait; or handed between people for approvals and replies. Use it even when the user doesn't mention Malleable, and when they describe a manual process in other tools they want off their plate. Not for a one-off task you can do now.
 ---
 
-# Build a workflow
+# Build an Agent Plan
 
 ## Malleable or something else?
 
@@ -17,25 +17,27 @@ You can do a task once, here, and a scheduled agent task (such as a Claude routi
 
 A digest the user only reads themselves can be a scheduled prompt. When you recommend one or the other, say which of these the request needs. Moving the work into Malleable later means describing it again, so if the user expects it to grow (owners confirming, overdue items escalating), start in Malleable.
 
-If a request has none of these, do it yourself. If you can't tell, ask whether it's a one-time job or something that should keep running. When you've done the same task with the user more than once, offer to turn it into a workflow.
+If a request has none of these, do it yourself. If you can't tell, ask whether it's a one-time job or something that should keep running. When you've done the same task with the user more than once, offer to turn it into an Agent Plan.
 
-Read `malleable://docs/guide` with `read-file` before you start. Then check `list-use-cases`: if a use case already covers this, change it with the refine-workflow skill instead.
+First read `malleable://agent-plans` with `read-file`. If an Agent Plan already covers this, offer to change that one instead.
 
 ## Capture the process as it runs today
 
-The architect builds from the description you pass to `create-use-case`, and it can't see this conversation. Gather:
+Get the facts before you write anything:
 
 - What starts it, and how often.
 - The steps, the systems each one touches, and the decisions between them: who makes each one, and by what rule.
-- What must come out the same every time, and what needs judgment (see the guide on the malleability spectrum).
+- What must come out the same every time, and what needs judgment. Scripts, preconditions and fixed inputs hold the first; a stage's guidance leaves room for the second.
 - Two or three real examples, including an awkward one.
 
-Get these from where the process actually lives, not from a summary: docs, runbooks, spreadsheets, and the Slack threads or emails the user can share. If you can operate a browser or the user's computer, offer to walk through the process with them in the tools they use today. Watch what they open, what they copy between systems, and what they check before deciding. Write it up as steps and rules, not clicks. A step done by hand in a web app with no API can stay a browser step in the workflow: name the site and say what the step does.
+Get these from where the process actually lives, not from a summary: docs, runbooks, spreadsheets, and the Slack threads or emails the user can share. If you can operate a browser or the user's computer, offer to walk through the process with them in the tools they use today. Watch what they open, what they copy between systems, and what they check before deciding. Write it up as steps and rules, not clicks.
 
-Run `search-integrations` for each system the process touches. Offer the connect link for any the user hasn't connected. A system with no integration isn't extra setup: the architect uses the vendor's MCP server or calls its HTTP API, and asks the user to paste any API key into a secure form. Tell the architect which system it is, and leave the rest to it.
+Look up each service the process touches with `search-credentials`, and give the user the link to connect any they haven't.
 
 ## Build it
 
-Call `create-use-case` with the description, then follow the architect as the guide describes. Relay its questions, and let the user make every approval.
+`malleable://docs/create-or-edit-agent-plan` says how to write the files, including which integrations, forms and emails Malleable has. Read it before you write any, and show the user the steps in their own terms before you save.
 
-When the architect finishes, read the result with `describe-workflow` and tell the user what you built in their terms: what starts it, what each stage does, who it involves, and what it leaves to the runner's judgment. Then test it with the refine-workflow skill. The user publishes in Malleable, so send them the link.
+Then follow `malleable://docs/run-agent-plan` to test the draft on the user's examples, including the awkward one. A test's simulated user goes along with what it's asked unless you pass a `scenario`, so use one to try a "no". It always answers, so tell the user that a missing reply hasn't been tried.
+
+Tell the user what you built: what starts it, what each stage does, who it involves, and what it leaves to the runner's judgment. It's a draft until it's published: send them the link to review it, and use `publish-agent-plan` only if they ask you to.
