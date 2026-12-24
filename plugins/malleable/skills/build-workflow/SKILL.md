@@ -1,21 +1,23 @@
 ---
 name: build-workflow
-description: Turn a process into a Malleable Agent Plan, a workflow that keeps running after this conversation ends, or decide whether Malleable or a scheduled task fits it better. Use when the user wants work done repeatedly and the same way each time; started by something outside this conversation (a Slack or Teams message, an email, a form, a webhook); run on a schedule or after a wait; or handed between people for approvals and replies. Use it even when the user doesn't mention Malleable, and when they describe a manual process in other tools they want off their plate. Not for a one-off task you can do now.
+description: Write the steps of repeated work with the user as an Agent Plan, so it's done the same way each time, hands off to people, and picks up after a wait. You can do the work yourself, or Malleable can run it in the background. Use when the user wants work done repeatedly and the same way each time; started by something outside this conversation (a Slack or Teams message, an email, a form, a webhook); run on a schedule or after a wait; or handed between people for approvals and replies. Use it even when the user doesn't mention Malleable, and when they describe a manual process in other tools they want off their plate. Also helps decide when a scheduled task is enough. Not for a one-off task you can do now.
 ---
 
 # Build an Agent Plan
 
-## Malleable or something else?
+An Agent Plan is a plan you follow: its stages, the rules in each, and where a person decides. Malleable keeps it, holds its place while it waits, and records what happened. You write it with the user, and you can do its work too.
 
-You can do a task once, here, and a scheduled task (such as a Claude routine) can rerun a prompt on one person's account. Malleable fits when the work:
+## Does it need a plan?
 
-- **Has to come out the same every time.** The steps, rules, and who to ask are saved once as a plan, and anything that must never vary, like a calculation or a threshold, can be fixed outright. A scheduled prompt has a model reread the data and decide afresh on every run.
-- **Needs a record.** Every execution is kept with its status, its data, and what it decided, so the team can show what happened, for example to an auditor.
+Do a one-off task here, now. A scheduled task (such as a Claude routine) is enough for something like a digest that only the user reads. An Agent Plan helps when the work:
+
+- **Has to come out the same every time.** The steps, rules, and who to ask are agreed once, and anything that must never vary, like a calculation or a threshold, can be fixed outright.
+- **Needs a record.** Every execution is kept with its status, its data, and what was decided, so the team can show what happened, for example to an auditor.
 - **Starts from outside.** A Slack or Teams message, an email, a form people can answer without an account, or a webhook, not just a timer.
-- **Waits on people.** It asks someone, waits days for the reply, reminds them, and escalates. A scheduled prompt runs and then it's done.
+- **Waits on people.** It can ask someone, wait days for the reply, remind them, and escalate.
 - **Belongs to the team.** The team can see it, run it, and change it, and a change can be tested on a draft before it's published.
 
-A digest the user only reads themselves can be a scheduled prompt. When you recommend one or the other, say which of these the request needs. Moving the work into Malleable later means describing it again, so if the user expects it to grow (owners confirming, overdue items escalating), start in Malleable.
+These work together: a scheduled task can set off an Agent Plan and do its work. When you recommend one, say which of these the request needs. If the user expects a simple task to grow (owners confirming, overdue items escalating), suggest starting with a plan, so they don't have to describe it again.
 
 If a request has none of these, do it yourself. If you can't tell, ask whether it's a one-time job or something that should keep running. When you've done the same task with the user more than once, offer to turn it into an Agent Plan.
 
@@ -34,10 +36,10 @@ Get these from where the process actually lives, not from a summary: docs, runbo
 
 Check which services the process touches are already connected to Malleable, and show the user where to connect each of the rest.
 
-## Build it
+## Write it together
 
 Malleable's instructions name two guides: one for creating or editing an Agent Plan, one for running it. The first says how to write the files, including which integrations, forms and emails Malleable has. Read it before you write any, and show the user the steps in their own terms before you save.
 
 Then follow the second to test the draft on the user's examples, including the awkward one. A test's simulated user goes along with what it's asked unless you pass a `scenario`, so use one to try a "no". It always answers, so tell the user that a missing reply hasn't been tried.
 
-Tell the user what you built: what starts it, what each stage does, who it involves, and what it leaves to the runner's judgment. It's a draft until it's published: show them where to review it, and use `publish-agent-plan` only if they ask you to.
+Tell the user what the plan says: what starts it, what each stage does, who it involves, and what it leaves to judgment. It's a draft until it's published: show them where to review it, and use `publish-agent-plan` only if they ask you to.

@@ -1,8 +1,8 @@
 {
   "name": "malleable",
-  "version": "0.0.14",
+  "version": "0.0.15",
   "displayName": "Malleable",
-  "description": "Build, test, and run the work your team repeats: approvals, requests, and recurring operations.",
+  "description": "Hand your team's repetitive work to Claude, and have it done the same way every time.\n\nYou and Claude write the steps together as an Agent Plan, and you approve it before it runs. Then Claude does the work, or Malleable runs it in the background.\n\n• Start from a doc, an example or a conversation, and read each stage before you approve it.\n• Fix what must never vary, like a calculation or a limit, and leave the rest to judgment.\n• Hand off to a teammate for an approval or an answer, even if it takes days, and the work picks up from there.\n• Save unlimited Agent Plans, and their run history, to your free Malleable account.\n• On Malleable's Agent Platform, the same plans can also start from a schedule, form or email, and Malleable does the work.",
   "author": {
     "name": "Malleable",
     "url": "https://www.usemalleable.com"

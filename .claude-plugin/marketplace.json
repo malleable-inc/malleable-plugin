@@ -5,13 +5,13 @@
     "url": "https://www.usemalleable.com"
   },
   "metadata": {
-    "description": "Build, test, and run the work your team repeats, from Claude."
+    "description": "Hand your team's repetitive work to Claude, done the same way every time."
   },
   "plugins": [
     {
       "name": "malleable",
       "source": "./plugins/malleable",
-      "description": "Build, test, and run the work your team repeats: approvals, requests, and recurring operations.",
+      "description": "Hand your team's repetitive work to Claude, and have it done the same way every time. You write the steps together, then Claude does the work or Malleable runs it in the background.",
       "category": "productivity"
     }
   ]
