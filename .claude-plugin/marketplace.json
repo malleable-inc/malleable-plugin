@@ -5,13 +5,13 @@
     "url": "https://www.usemalleable.com"
   },
   "metadata": {
-    "description": "Reliable AI for your team's repetitive work."
+    "description": "Build, test, and run the work your team repeats, from Claude."
   },
   "plugins": [
     {
       "name": "malleable",
       "source": "./plugins/malleable",
-      "description": "Claude uses Malleable to build and run Agent Plans for your team's repetitive work.",
+      "description": "Build, test, and run the work your team repeats: approvals, requests, and recurring operations.",
       "category": "productivity"
     }
   ]

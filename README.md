@@ -5,7 +5,7 @@
 It can qualify a new lead before it reaches sales, catch duplicate payments before they go out,
 chase a supplier for missing documents, or check forms against your SOP.
 
-This plugin lets Claude build, test, and improve Agent Plans like these for you, and look into how they're running.
+This plugin lets Claude build, test, and improve workflows like these for you, and look into how they're running.
 
 ## Install
 
@@ -22,7 +22,7 @@ Then sign in to Malleable from `/mcp`.
 
 ## What's inside
 
-- **Skill**: `build-workflow` turns a process, including one you do by hand in other tools today, into an Agent Plan.
+- **Skill**: `build-workflow` turns a process, including one you do by hand in other tools today, into a workflow.
 - **MCP server**: Malleable's hosted server at `https://www.usemalleable.com/mcp`,
-  with the tools and instructions to change, test, publish and run Agent Plans, and to see why a run went wrong.
+  with the tools and instructions to change, test, publish and run workflows, and to see why a run went wrong.
   It signs in with OAuth, and this repo holds no credentials.
